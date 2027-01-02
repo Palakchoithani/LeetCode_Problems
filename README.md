@@ -134,10 +134,12 @@
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Palakchoithani/LeetCode_Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Palakchoithani/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Palakchoithani/LeetCode_Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Palakchoithani/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
